@@ -1,7 +1,17 @@
 {
   "name": "tunedfeed",
   "version": "0.1.0",
+  "description": "Taste-trained video discovery with a dark, signal-driven YouTube recommendation lab.",
   "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/byalex33/tunedfeed.git"
+  },
+  "bugs": {
+    "url": "https://github.com/byalex33/tunedfeed/issues"
+  },
+  "homepage": "https://github.com/byalex33/tunedfeed#readme",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
