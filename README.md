@@ -164,38 +164,9 @@ TunedFeed is intentionally local-first:
 - Demo mode requires no external API key.
 - Clearing site data resets the trained profile.
 
-## Roadmap
-
-- [ ] Export and import taste profiles
-- [ ] Shareable recommendation sessions
-- [ ] Multi-profile support
-- [ ] More explainable ranking diagnostics
-- [ ] Keyboard shortcuts for the swipe deck
-- [ ] Integration tests for training and ranking flows
-- [ ] Optional account sync layer
-
 ## Contributing
 
-Contributions are welcome. A good first contribution could be:
-
-- Improving recommendation explanations
-- Adding more fallback demo videos
-- Enhancing accessibility and keyboard support
-- Adding tests around profile scoring
-- Improving YouTube API resilience and quota handling
-
-Recommended workflow:
-
-```bash
-# create a feature branch
-git checkout -b feat/your-feature
-
-# verify the project
-npm run lint
-npm run build
-```
-
-Then open a pull request with a clear description, screenshots for UI changes, and any relevant testing notes.
+Contributions are welcome, but all contributors must follow the project rules in [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
 
 ## License
 
